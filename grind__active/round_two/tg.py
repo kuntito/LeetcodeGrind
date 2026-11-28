@@ -1,2 +1,2 @@
-a = [float("inf")] * 3
-print(a)
+a = {1}
+print(type(a))
