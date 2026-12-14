@@ -5,7 +5,7 @@
             {
                 "scope": "entity.other.inherited-class.sl", // for backticks
                 "settings": {
-                    "foreground": "#372ac7",
+                    "foreground": "#8dc72a",
                 }
             }
         ]
