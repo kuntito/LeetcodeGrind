@@ -65,6 +65,18 @@ class UnionFind():
 # is really the direct parent of each node.
 # i should use a function to walk up to the root.
 
+# the following test case should return [0, 2, 3, 4, 5]
+# this code returns [0, 2, 3, 5]
+    # [
+    #     7,
+    #     [
+    #         [2, 4, 1],
+    #         [3, 5, 1],
+    #         [4, 5, 1],
+    #     ],
+    #     3,
+    # ]
+
 arr = [
     [
         5,
