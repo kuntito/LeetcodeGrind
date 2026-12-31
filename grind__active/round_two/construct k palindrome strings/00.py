@@ -15,26 +15,20 @@ class Solution:
             doubles += dubs
             singles += sings
 
-        unhandledPals = k
-        for _ in range(k):
-            if singles > 0:
-                singles -= 1
-                unhandledPals -= 1
-
-            if unhandledPals == 0:
-                break
-
-            if singles == 0:
-                break
-
-        if singles > 0:
+        if singles > k:
             return False
 
-        return unhandledPals == 0 or doubles >= unhandledPals or (doubles * 2) == unhandledPals
+        unhandledPals = k - singles
+
+        return doubles >= unhandledPals or doubles * 2 == unhandledPals 
     
 arr = [
     [        
         "qlkzenwmmnpkopu",
+        15,
+    ],
+    [
+        "ibzkwaxxaggkiwjbeysz",
         15,
     ]
 ]
